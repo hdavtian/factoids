@@ -1,0 +1,168 @@
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.swp
+*.swo
+
+# =========================
+# Editors / IDEs
+# =========================
+# IntelliJ / JetBrains
+.idea/
+*.iml
+out/
+
+# VS Code (keep recommended extensions file if you want)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# =========================
+# Node / React / Next.js
+# =========================
+node_modules/
+dist/
+build/
+.tmp/
+temp/
+.npmrc
+.npm/
+.pnp.*
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+
+# Next.js
+.next/
+out/
+
+# Vite
+.vite/
+
+# Storybook
+.storybook-out/
+storybook-static/
+
+# Testing (Jest, Vitest, Playwright, Cypress)
+coverage/
+.vitest/
+.vitest_temp/
+playwright-report/
+playwright/.cache/
+test-results/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files (keep templates like .env.example committed)
+.env
+.env.*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Lockfiles — KEEP these for reproducible builds
+# (intentionally not ignored)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# =========================
+# Monorepo tools
+# =========================
+# Turborepo
+.turbo/
+# Nx (if you add it later)
+.nx/cache/
+nx-out/
+
+# Generated artifacts (TypeScript build caches)
+*.tsbuildinfo
+
+# =========================
+# Java / Spring Boot
+# =========================
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle (if present; harmless to ignore)
+.gradle/
+build/
+**/build/
+
+# Spring tooling
+.springBeans
+.spring/
+actuator.log
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# =========================
+# OpenAPI / Codegen (adjust to your setup)
+# =========================
+# If you generate client SDKs at build time, ignore the output dir.
+# If you prefer committing the generated client, delete or comment this.
+packages/api-client/dist/
+packages/api-client/build/
+packages/api-client/*.map
+# Example for orval/openapi-typescript temp files
+.orval-cache/
+openapi.json
+openapi.yaml
+
+# =========================
+# Lint/Format caches
+# =========================
+.eslintcache
+.stylelintcache
+.prettier-cache/
+.prettier-cache
+
+# =========================
+# Images / design exports (optional)
+# =========================
+*.sketch
+*.fig
+*.psd
+
+# =========================
+# Docker / local infra
+# =========================
+# Compose state
+docker-data/
+.docker/
+docker-compose.override.yml
+
+# Volumes / bind mounts you might create locally
+infra/qdrant_storage/
+infra/ollama_models/
+infra/openwebui_data/
+
+# =========================
+# Misc
+# =========================
+*.local
+*.sublime-project
+*.sublime-workspace

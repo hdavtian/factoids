@@ -1,0 +1,41 @@
+### Create factoid
+POST http://localhost:8080/api/factoids
+Content-Type: application/json
+
+{
+  "title": "First Fact",
+  "description": "Hello JPA",
+  "status": true
+}
+
+### List factoids (paged)
+GET http://localhost:8080/api/factoids?page=0&size=10&sort=title,asc
+
+### Get by id
+GET http://localhost:8080/api/factoids/1
+
+### Update
+PUT http://localhost:8080/api/factoids/1
+Content-Type: application/json
+
+{
+  "title": "Updated Title",
+  "description": "Changed description",
+  "status": false
+}
+
+### Delete
+DELETE http://localhost:8080/api/factoids/1
+
+### Validation check (should 400)
+POST http://localhost:8080/api/factoids
+Content-Type: application/json
+
+{
+  "title": "",
+  "description": "This should fail",
+  "status": true
+}
+
+### Not found check (should 404)
+GET http://localhost:8080/api/factoids/999999
